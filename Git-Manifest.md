@@ -12,3 +12,4 @@ These are the naming scheme for the different branches in the repo:
 - **release/_ReleaseName_**: Once the development has finished, the development branch should be forked in a release branch where it will be stabilized, that means that only bugfixes can be developed in release branches. Each bug fixed may be merged in the development branch too. Once the branch is stabilized it can be merged in master and in development if necessary.
 
 ## Commits
+// TODO
