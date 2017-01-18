@@ -1,4 +1,3 @@
-# Git manifest
 These are the guidelines that all the members must follow when using Git in shared repos. Some exceptions may apply in, for example, asset repositories where branching schemes, etc. are difficult to follow or involve more work than it should.
 
 ## Repository structure
