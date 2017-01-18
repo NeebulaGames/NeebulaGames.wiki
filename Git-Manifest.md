@@ -10,3 +10,5 @@ These are the naming scheme for the different branches in the repo:
 - **feature/_NameOfTheFeature_**: All the functionalities should be developed using a separate branch using this name scheme. The name must be short and descriptive, and it can include the #number of the issue related at the beginning (optional).
 - **hotfix/_NameOfTheFix_**: All the hotfixes of the master branch should be developed in those branches. Once the hotfix is finished and integrated into master, it should also be integrated in the development branch if necessary.
 - **release/_ReleaseName_**: Once the development has finished, the development branch should be forked in a release branch where it will be stabilized, that means that only bugfixes can be developed in release branches. Each bug fixed may be merged in the development branch too. Once the branch is stabilized it can be merged in master and in development if necessary.
+
+## Commits
