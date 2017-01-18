@@ -5,3 +5,4 @@ This wiki contains all the guidelines followed by the team.
 // TODO
 
 ## Guidelines
+- [Git Manifest](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-manifest)
