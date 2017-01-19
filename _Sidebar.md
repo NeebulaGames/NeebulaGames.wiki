@@ -6,5 +6,3 @@
     - [Pull Requests](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#pull-requests)
   - [Commits](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#commits)
     - [Referencing issues](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#referencing-issues)
-      - [The issue is being developed inside a branch](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#the-issue-is-being-developed-inside-a-branch)
-      - [The issue is being developed directly on develop](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#the-issue-is-being-developed-directly-on-develop)
