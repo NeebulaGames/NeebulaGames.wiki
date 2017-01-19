@@ -1,5 +1,5 @@
 - [Home](https://github.com/NeebulaGames/NeebulaGames/wiki)
 - [Git Manifest](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest)
- - [Repository Structure](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#repository-structure)
-  - [Branch naming conventions](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#branch-naming-conventions)
- - [Commits](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#commits)
+  - [Repository Structure](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#repository-structure)
+    - [Branch naming conventions](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#branch-naming-conventions)
+  - [Commits](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#commits)
