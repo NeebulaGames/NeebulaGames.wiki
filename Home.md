@@ -6,3 +6,9 @@ This wiki contains all the guidelines followed by the team.
 
 ## Guidelines
 - [Git Manifest](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-manifest)
+  - [Repository Structure](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#repository-structure)
+    - [Branch naming conventions](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#branch-naming-conventions)
+    - [Merging](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#merging)
+    - [Pull Requests](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#pull-requests)
+  - [Commits](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#commits)
+    - [Referencing issues](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#referencing-issues)
