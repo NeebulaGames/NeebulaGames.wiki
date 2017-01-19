@@ -6,3 +6,5 @@
     - [Pull Requests](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#pull-requests)
   - [Commits](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#commits)
     - [Referencing issues](https://github.com/NeebulaGames/NeebulaGames/wiki/Git-Manifest#referencing-issues)
+- [Code Conventions](https://github.com/NeebulaGames/NeebulaGames/wiki/Code-Conventions)
+  - [Style Guidelines](https://github.com/NeebulaGames/NeebulaGames/wiki/Code-Conventions#style-guidelines)
