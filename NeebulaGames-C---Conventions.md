@@ -1,4 +1,4 @@
-# Neebula C++ conventions
+# Neebula Games C++ conventions
 
 Here are collected different C++ conventions used in our non-UE4 projects.
 
