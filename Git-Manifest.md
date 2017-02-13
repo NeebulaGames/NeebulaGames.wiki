@@ -5,7 +5,7 @@ All the repositories must follow a Git flow structure, so all repositories must 
 
 ### Branch naming conventions
 These are the naming scheme for the different branches in the repo:
-- **master**: Contains stable snapshots of the project. Only fully tested code and correct assets should be included in this branch. Only the lead developer (?) can commit to this branch.
+- **master**: Contains stable snapshots of the project. Only fully tested code and correct assets should be included in this branch. Only the lead developer can make merges to this branch.
 - **development**: Contains the current development state of the project. This branch should *always* contain a working copy of the project, that means that only that functionality that works and doesn't break the build can be included. This branch shouldn't receive direct commits, only merges from pull requests reviewed and tested by a member of the team.
 - **feature/_NameOfTheFeature_**: All the functionalities should be developed using a separate branch using this name scheme. The name must be short and descriptive, and it can include the #number of the issue related at the beginning (optional).
 - **hotfix/_NameOfTheFix_**: All the hotfixes of the master branch should be developed in those branches. Once the hotfix is finished and integrated into master, it should also be integrated in the development branch if necessary.
